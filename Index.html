@@ -1,0 +1,1977 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nuestro 2026 — Para ti, mi princesita hermosa ❣️</title>
+
+  <!-- Google Fonts: Playfair Display, Caveat & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       VARIABLES & BASE VINTAGE
+    ===================================================================== */
+    :root {
+      --bg-cream: #FAF3E8;
+      --bg-cream-deep: #EFE3CE;
+      --paper-white: #FFFDF9;
+      --burgundy: #8B2635;
+      --burgundy-dark: #681B27;
+      --gold: #C9A45C;
+      --gold-soft: #E8D5A8;
+      --ink: #3A261E;
+      --ink-soft: #6C5245;
+      --shadow-polaroid: 0 14px 32px rgba(58, 38, 30, 0.14), 0 3px 8px rgba(58, 38, 30, 0.08);
+      --shadow-soft: 0 10px 24px rgba(58, 38, 30, 0.1);
+      --tape-bg: rgba(232, 213, 168, 0.78);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background-color: #2A1D17;
+      background-image:
+        radial-gradient(circle at 20% 10%, rgba(201, 164, 92, 0.16), transparent 45%),
+        radial-gradient(circle at 80% 90%, rgba(139, 38, 53, 0.18), transparent 45%);
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Contenedor móvil centrado tipo álbum vintage */
+    .album-shell {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(rgba(139, 38, 53, 0.03) 1px, transparent 0),
+        radial-gradient(rgba(201, 164, 92, 0.06) 1px, transparent 0),
+        radial-gradient(circle at 50% 0%, rgba(201, 164, 92, 0.2), transparent 55%);
+      background-size: 26px 26px, 18px 18px, 100% 100%;
+      background-position: 0 0, 9px 11px, 0 0;
+      box-shadow: 0 0 60px rgba(0, 0, 0, 0.45);
+      overflow-x: hidden;
+    }
+
+    @media (min-width: 560px) {
+      .album-shell {
+        margin: 24px auto;
+        border-radius: 24px;
+        border: 1px solid rgba(201, 164, 92, 0.45);
+      }
+    }
+
+    .font-serif { font-family: 'Playfair Display', Georgia, serif; }
+    .font-hand { font-family: 'Caveat', cursive; }
+
+    section {
+      padding: 40px 20px;
+      position: relative;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .section-eyebrow {
+      display: block;
+      font-family: 'Caveat', cursive;
+      font-size: 1.5rem;
+      color: var(--burgundy);
+      text-align: center;
+      margin-bottom: 2px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.85rem;
+      line-height: 1.18;
+      text-align: center;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    .section-helper {
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      text-align: center;
+      margin: 0 auto 22px;
+      max-width: 390px;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 6px auto 18px;
+      font-size: 0.95rem;
+    }
+    .divider::before,
+    .divider::after {
+      content: "";
+      width: 58px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    /* Cinta adhesiva vintage (Washi Tape) */
+    .washi-tape {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 86px;
+      height: 22px;
+      background: var(--tape-bg);
+      border-left: 1px dashed rgba(108, 82, 69, 0.35);
+      border-right: 1px dashed rgba(108, 82, 69, 0.35);
+      box-shadow: 0 2px 6px rgba(58, 38, 30, 0.12);
+      z-index: 6;
+      pointer-events: none;
+    }
+
+    /* =====================================================================
+       1. HERO / PORTADA
+    ===================================================================== */
+    .hero {
+      padding: 46px 20px 36px;
+      text-align: center;
+      border-bottom: 2px dashed rgba(201, 164, 92, 0.45);
+    }
+
+    .hero-pill {
+      display: inline-block;
+      padding: 6px 15px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold);
+      background: rgba(255, 253, 249, 0.92);
+      color: var(--burgundy);
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero-sub {
+      font-family: 'Caveat', cursive;
+      font-size: 1.8rem;
+      color: var(--burgundy);
+      margin: 0 0 2px;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.75rem;
+      line-height: 1.08;
+      margin: 0 0 22px;
+      color: var(--ink);
+    }
+
+    .hero-polaroid {
+      position: relative;
+      max-width: 300px;
+      margin: 0 auto 24px;
+      background: var(--paper-white);
+      padding: 13px 13px 18px;
+      border-radius: 6px;
+      border: 1px solid rgba(58, 38, 30, 0.08);
+      box-shadow: var(--shadow-polaroid);
+      transform: rotate(-1.8deg);
+    }
+
+    .hero-img-wrap {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 4px;
+      overflow: hidden;
+      background: #EFE3CE;
+      cursor: zoom-in;
+    }
+
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-caption {
+      font-family: 'Caveat', cursive;
+      font-size: 1.38rem;
+      color: var(--ink);
+      margin-top: 11px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 11px;
+      max-width: 280px;
+      margin: 0 auto;
+    }
+
+    .btn-burgundy {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--burgundy), #A63344);
+      color: #FFFDF9;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(139, 38, 53, 0.28);
+      transition: transform 0.16s ease;
+    }
+    .btn-burgundy:active { transform: scale(0.96); }
+
+    .btn-gold-outline {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gold);
+      background: var(--paper-white);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 5px 14px rgba(58, 38, 30, 0.08);
+      transition: transform 0.16s ease;
+    }
+    .btn-gold-outline:active { transform: scale(0.96); }
+
+    /* =====================================================================
+       2. CONTADOR EN VIVO (SOLO NOVIOS OFICIALES)
+    ===================================================================== */
+    .counter-card {
+      position: relative;
+      background: linear-gradient(160deg, var(--paper-white), #F7ECE2);
+      border: 1.5px solid rgba(139, 38, 53, 0.42);
+      border-radius: 18px;
+      padding: 20px 14px 18px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+    }
+    .counter-card::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px dashed rgba(201, 164, 92, 0.55);
+      border-radius: 12px;
+      pointer-events: none;
+    }
+    .counter-heading {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 600;
+      margin: 0 0 2px;
+    }
+    .counter-sub {
+      font-family: 'Caveat', cursive;
+      font-size: 1.24rem;
+      color: var(--burgundy);
+      margin: 0 0 14px;
+    }
+    .counter-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+    }
+    .counter-box {
+      background: linear-gradient(180deg, #4B3328 0%, #3A261E 50%, #301E17 51%, #432C22 100%);
+      color: var(--bg-cream);
+      border-radius: 11px;
+      padding: 11px 4px 9px;
+      box-shadow: 0 5px 12px rgba(58, 38, 30, 0.22);
+      position: relative;
+    }
+    .counter-box::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 1px;
+      background: rgba(0, 0, 0, 0.35);
+    }
+    .counter-num {
+      display: block;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.48rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .counter-label {
+      display: block;
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-top: 6px;
+    }
+
+    /* =====================================================================
+       3. LÍNEA DE TIEMPO MES A MES + CARRUSEL
+    ===================================================================== */
+    .timeline {
+      position: relative;
+      padding-left: 22px;
+      margin-top: 12px;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 16px;
+      bottom: 16px;
+      left: 7px;
+      border-left: 2px dashed rgba(139, 38, 53, 0.35);
+    }
+
+    .month-card-wrap {
+      position: relative;
+      margin-bottom: 34px;
+    }
+    .timeline-pin {
+      position: absolute;
+      left: -21px;
+      top: 22px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 3px solid var(--bg-cream);
+      box-shadow: 0 0 0 1.5px rgba(139, 38, 53, 0.45);
+    }
+    .month-card-wrap.special .timeline-pin {
+      background: var(--burgundy);
+      width: 16px;
+      height: 16px;
+      left: -22px;
+    }
+
+    .polaroid {
+      position: relative;
+      background: var(--paper-white);
+      padding: 12px 12px 16px;
+      border-radius: 6px;
+      border: 1px solid rgba(58, 38, 30, 0.07);
+      box-shadow: var(--shadow-polaroid);
+      transition: transform 0.28s ease;
+    }
+    .month-card-wrap:nth-child(odd) .polaroid { transform: rotate(-1.1deg); }
+    .month-card-wrap:nth-child(even) .polaroid { transform: rotate(1.1deg); }
+    .month-card-wrap.viewing-extra .polaroid { transform: rotate(0deg); }
+
+    .carousel-viewport {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 4px;
+      overflow: hidden;
+      background: #1C1411;
+      touch-action: pan-y;
+    }
+    .carousel-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .carousel-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #EFE3CE;
+    }
+    .carousel-slide.is-video {
+      background: #1C1411;
+    }
+    .carousel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+    }
+    .carousel-slide video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      background: #1C1411;
+    }
+
+    /* Contador arriba a la derecha (1 / 2, 1 / 5...) */
+    .slide-counter {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 8;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(58, 38, 30, 0.72);
+      color: #FFFDF9;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      backdrop-filter: blur(4px);
+      pointer-events: none;
+    }
+
+    /* Flechas circulares ‹ › */
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 9;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 253, 249, 0.8);
+      background: rgba(58, 38, 30, 0.68);
+      color: #FFFDF9;
+      font-size: 1.45rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+      transition: transform 0.14s ease, opacity 0.2s ease;
+    }
+    .carousel-btn:active { transform: translateY(-50%) scale(0.9); }
+    .carousel-btn.prev { left: 8px; }
+    .carousel-btn.next { right: 8px; }
+    .carousel-btn.disabled {
+      opacity: 0.3;
+      pointer-events: none;
+    }
+
+    /* Puntitos indicadores */
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .dot-btn {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      border: none;
+      padding: 0;
+      background: rgba(58, 38, 30, 0.24);
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+    .dot-btn.active {
+      width: 20px;
+      border-radius: 999px;
+      background: var(--burgundy);
+    }
+
+    /* Texto del mes (visible solo en la foto principal, slide 0) */
+    .polaroid-meta {
+      padding-top: 10px;
+    }
+    .month-card-wrap.viewing-extra .polaroid-meta {
+      display: none;
+    }
+    .month-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      margin-bottom: 2px;
+    }
+    .month-title {
+      font-family: 'Caveat', cursive;
+      font-size: 1.68rem;
+      line-height: 1.08;
+      margin: 0 0 5px;
+      color: var(--ink);
+    }
+    .month-desc {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    /* =====================================================================
+       4. COSAS QUE AMAMOS JUNTOS
+    ===================================================================== */
+    .love-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 11px;
+    }
+    .love-card {
+      background: var(--paper-white);
+      border: 1.5px dashed rgba(139, 38, 53, 0.35);
+      border-radius: 14px;
+      padding: 15px 10px;
+      text-align: center;
+      box-shadow: 0 6px 16px rgba(58, 38, 30, 0.06);
+    }
+    .love-emoji {
+      display: block;
+      font-size: 1.75rem;
+      margin-bottom: 6px;
+    }
+    .love-label {
+      font-family: 'Caveat', cursive;
+      font-size: 1.3rem;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+
+    /* =====================================================================
+       5. TOCADISCOS VINTAGE — YOKO
+    ===================================================================== */
+    .vinyl-card {
+      background: linear-gradient(155deg, #3A261E, #221612);
+      color: var(--bg-cream);
+      border-radius: 22px;
+      padding: 24px 18px 22px;
+      text-align: center;
+      border: 1.5px solid rgba(201, 164, 92, 0.5);
+      box-shadow: 0 18px 36px rgba(58, 38, 30, 0.32);
+    }
+    .turntable {
+      position: relative;
+      width: 220px;
+      height: 184px;
+      margin: 12px auto 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .vinyl-disc {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      background: repeating-radial-gradient(circle at center, #14100E 0 4px, #241C18 5px 6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.55), inset 0 0 0 3px rgba(255, 255, 255, 0.06);
+      cursor: pointer;
+    }
+    .vinyl-disc.spinning {
+      animation: spinVinyl 4.4s linear infinite;
+    }
+    @keyframes spinVinyl {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .vinyl-center {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--burgundy), var(--burgundy-dark));
+      border: 3px solid var(--gold-soft);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #FFFDF9;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+    .vinyl-spindle {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #14100E;
+      margin-top: 2px;
+    }
+    .tonearm {
+      position: absolute;
+      top: 10px;
+      right: 6px;
+      width: 68px;
+      height: 104px;
+      transform-origin: 54px 14px;
+      transform: rotate(-18deg);
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .vinyl-card.playing .tonearm {
+      transform: rotate(12deg);
+    }
+
+    .track-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.52rem;
+      margin: 0 0 12px;
+      color: #FFFDF9;
+    }
+    .progress-wrap {
+      max-width: 320px;
+      margin: 0 auto 14px;
+    }
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 999px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold), #DF8A8E);
+      border-radius: 999px;
+      transition: width 0.15s linear;
+    }
+    .time-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      color: rgba(250, 243, 232, 0.78);
+      margin-top: 5px;
+    }
+    .vinyl-note {
+      font-family: 'Caveat', cursive;
+      font-size: 1.24rem;
+      color: var(--gold-soft);
+      margin: 12px 0 0;
+    }
+    .audio-status {
+      display: none;
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: rgba(139, 38, 53, 0.42);
+      border: 1px solid rgba(232, 213, 168, 0.45);
+      color: #FFFDF9;
+      font-size: 0.8rem;
+    }
+    .audio-status.show { display: block; }
+
+    /* =====================================================================
+       6. 5 TARJETAS GIRATORIAS 3D
+    ===================================================================== */
+    .flip-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 11px;
+    }
+    .flip-card {
+      perspective: 1000px;
+      height: 168px;
+      cursor: pointer;
+    }
+    .flip-card.full {
+      grid-column: span 2;
+      height: 142px;
+    }
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card.flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 15px;
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0 7px 18px rgba(58, 38, 30, 0.1);
+    }
+    .flip-front {
+      background: var(--paper-white);
+      border: 1.5px solid rgba(201, 164, 92, 0.55);
+      color: var(--ink);
+    }
+    .flip-card.full .flip-front {
+      background: linear-gradient(135deg, #FFF8E6, #F3E4C2);
+    }
+    .flip-num {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin-bottom: 4px;
+    }
+    .flip-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 0.96rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .flip-hint {
+      font-family: 'Caveat', cursive;
+      font-size: 1.12rem;
+      color: var(--ink-soft);
+    }
+    .flip-back {
+      background: linear-gradient(145deg, var(--burgundy), var(--burgundy-dark));
+      color: #FFFDF9;
+      transform: rotateY(180deg);
+      font-size: 0.84rem;
+      line-height: 1.44;
+    }
+    .flip-card.full .flip-back {
+      background: linear-gradient(145deg, #8E6924, #684B15);
+      font-size: 0.88rem;
+    }
+
+    /* =====================================================================
+       7. TRIVIA DIVERTIDA
+    ===================================================================== */
+    .quiz-box {
+      background: var(--paper-white);
+      border: 1.5px solid rgba(201, 164, 92, 0.5);
+      border-radius: 18px;
+      padding: 22px 16px;
+      box-shadow: var(--shadow-soft);
+    }
+    .quiz-dots {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      margin-bottom: 14px;
+    }
+    .q-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--bg-cream-deep);
+    }
+    .q-dot.done { background: var(--burgundy); }
+    .q-dot.active { background: var(--gold); transform: scale(1.25); }
+    .quiz-question {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.16rem;
+      line-height: 1.35;
+      text-align: center;
+      margin: 0 0 16px;
+    }
+    .quiz-options {
+      display: grid;
+      gap: 9px;
+    }
+    .quiz-opt {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 11px;
+      border: 1.5px solid rgba(139, 38, 53, 0.25);
+      background: var(--paper-white);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.92rem;
+      text-align: left;
+      cursor: pointer;
+    }
+    .quiz-opt.correct {
+      background: #E8F4E5;
+      border-color: #4E8A46;
+      color: #21451C;
+      font-weight: 600;
+    }
+    .quiz-opt.wrong {
+      background: #FCEAE8;
+      border-color: #BF4F43;
+      color: #64211A;
+    }
+    .quiz-feedback {
+      min-height: 22px;
+      margin-top: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--burgundy);
+      text-align: center;
+    }
+
+    /* =====================================================================
+       8. POSTAL DE METAS 2027
+    ===================================================================== */
+    .postcard {
+      background: var(--paper-white);
+      border-radius: 16px;
+      padding: 10px;
+      box-shadow: var(--shadow-soft);
+      background-image: repeating-linear-gradient(
+        -45deg,
+        var(--burgundy) 0 12px,
+        var(--paper-white) 12px 22px,
+        var(--gold) 22px 34px,
+        var(--paper-white) 34px 44px
+      );
+    }
+    .postcard-inner {
+      background: var(--paper-white);
+      border-radius: 10px;
+      padding: 18px 14px;
+    }
+    .wish-progress {
+      text-align: center;
+      font-family: 'Caveat', cursive;
+      font-size: 1.3rem;
+      color: var(--burgundy);
+      margin-bottom: 12px;
+    }
+    .wish-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 9px;
+    }
+    .wish-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 12px;
+      border-radius: 10px;
+      background: var(--bg-cream);
+      border: 1px solid rgba(201, 164, 92, 0.35);
+      cursor: pointer;
+    }
+    .wish-item.checked {
+      background: #F4EAD6;
+      border-color: var(--gold);
+    }
+    .wish-check {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      color: transparent;
+      background: var(--paper-white);
+    }
+    .wish-item.checked .wish-check {
+      background: var(--burgundy);
+      border-color: var(--burgundy);
+      color: #FFFDF9;
+    }
+    .wish-text {
+      font-size: 0.89rem;
+      line-height: 1.4;
+    }
+
+    /* =====================================================================
+       9. SOBRE LACRADO & CARTA
+    ===================================================================== */
+    .envelope {
+      background: #EEDCC0;
+      border: 1.5px solid rgba(139, 38, 53, 0.35);
+      border-radius: 16px;
+      padding: 26px 18px 22px;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 0 12px 26px rgba(58, 38, 30, 0.14);
+    }
+    .envelope-to {
+      font-family: 'Caveat', cursive;
+      font-size: 1.58rem;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .wax-seal {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 8px;
+      border-radius: 50%;
+      border: none;
+      background: radial-gradient(circle at 35% 30%, #B44252, var(--burgundy) 65%, #5E1721);
+      font-size: 1.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 18px rgba(94, 23, 33, 0.45), inset 0 2px 4px rgba(255, 255, 255, 0.2);
+      cursor: pointer;
+    }
+    .envelope-hint {
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      font-style: italic;
+    }
+    .letter-paper {
+      display: none;
+      margin-top: 16px;
+      background: var(--paper-white);
+      border: 1px solid rgba(201, 164, 92, 0.55);
+      border-radius: 14px;
+      padding: 22px 18px;
+      box-shadow: 0 14px 30px rgba(58, 38, 30, 0.14);
+      font-size: 0.93rem;
+      line-height: 1.7;
+      color: var(--ink);
+      white-space: pre-wrap;
+      text-align: left;
+    }
+    .letter-paper.open {
+      display: block;
+      animation: unfold 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes unfold {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* =====================================================================
+       10. BRINDIS FINAL & LIGHTBOX
+    ===================================================================== */
+    .finale {
+      text-align: center;
+      padding-bottom: 56px;
+      background: radial-gradient(circle at 50% 100%, rgba(201, 164, 92, 0.22), transparent 65%);
+    }
+    .btn-finale {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 28px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold), #A57C31);
+      color: #FFFDF9;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.06rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 12px 26px rgba(165, 124, 49, 0.36);
+    }
+    .btn-finale:active { transform: scale(0.96); }
+    .footer-note {
+      margin-top: 26px;
+      font-family: 'Caveat', cursive;
+      font-size: 1.24rem;
+      color: var(--ink-soft);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(18, 12, 10, 0.94);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-content {
+      max-width: 100%;
+      max-height: 86vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-content img,
+    .lightbox-content video {
+      max-width: 100%;
+      max-height: 86vh;
+      border-radius: 8px;
+      object-fit: contain;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6);
+    }
+    .lb-close {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 253, 249, 0.55);
+      background: rgba(58, 38, 30, 0.85);
+      color: #FFFDF9;
+      font-size: 1.6rem;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 260;
+    }
+    .lb-nav {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 253, 249, 0.55);
+      background: rgba(58, 38, 30, 0.78);
+      color: #FFFDF9;
+      font-size: 1.6rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 260;
+    }
+    .lb-nav.prev { left: 10px; }
+    .lb-nav.next { right: 10px; }
+    .lb-nav.hidden { display: none; }
+
+    /* Fireworks Canvas */
+    #fireworksCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 200;
+      display: none;
+    }
+    #fireworksCanvas.active { display: block; }
+
+    .toast-modal {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(20px);
+      width: calc(100% - 32px);
+      max-width: 420px;
+      background: rgba(58, 38, 30, 0.96);
+      color: var(--bg-cream);
+      border: 1.5px solid var(--gold);
+      border-radius: 16px;
+      padding: 18px 16px;
+      text-align: center;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+      z-index: 210;
+    }
+    .toast-modal.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+    .toast-modal h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: var(--gold-soft);
+      margin: 0 0 6px;
+      font-size: 1.28rem;
+    }
+    .toast-modal p {
+      margin: 0 0 12px;
+      font-size: 0.88rem;
+      line-height: 1.45;
+    }
+    .btn-mini-gold {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-soft);
+      background: rgba(255, 255, 255, 0.1);
+      color: #FFFDF9;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="album-shell">
+
+    <!-- 1. HERO / PORTADA -->
+    <header class="hero">
+      <div class="hero-pill">ENERO – DICIEMBRE 2026 • EDICIÓN VINTAGE</div>
+      <p class="hero-sub">Para ti, mi princesita hermosa ❣️</p>
+      <h1 class="hero-title">Nuestro 2026</h1>
+
+      <div class="hero-polaroid">
+        <div class="washi-tape"></div>
+        <div class="hero-img-wrap" id="heroImgWrap">
+          <img id="heroCoverImg" src="Media/portada.jpg" alt="Nuestra foto de portada 2026" loading="eager" decoding="async" />
+        </div>
+        <div class="hero-caption">Nuestra favorita del año ❣️</div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#historia" class="btn-burgundy">Ver recuerdos ↓</a>
+        <button type="button" class="btn-gold-outline" id="heroMusicBtn">▶ Escuchar Yoko ❣️</button>
+      </div>
+    </header>
+
+    <!-- 2. CONTADOR EN VIVO (SOLO NOVIOS OFICIALES) -->
+    <section id="contador" class="reveal">
+      <span class="section-eyebrow">Cada segundo contigo cuenta</span>
+      <h2 class="section-title">Nuestro tiempo juntos</h2>
+      <div class="divider">❣️</div>
+
+      <div class="counter-card">
+        <p class="counter-heading">Novios oficiales</p>
+        <p class="counter-sub">desde el 22 de mayo de 2026 ❣️</p>
+        <div class="counter-grid">
+          <div class="counter-box"><span class="counter-num" id="cDays">0</span><span class="counter-label">Días</span></div>
+          <div class="counter-box"><span class="counter-num" id="cHours">00</span><span class="counter-label">Horas</span></div>
+          <div class="counter-box"><span class="counter-num" id="cMins">00</span><span class="counter-label">Min</span></div>
+          <div class="counter-box"><span class="counter-num" id="cSecs">00</span><span class="counter-label">Seg</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TIMELINE MES A MES -->
+    <section id="historia" class="reveal">
+      <span class="section-eyebrow">Mes a mes</span>
+      <h2 class="section-title">Nuestra historia en 2026</h2>
+      <p class="section-helper">Usa las flechitas ‹ › o desliza en cada foto para ver los recuerdos escondidos del mes ❣️</p>
+      <div class="divider">❣️</div>
+
+      <div class="timeline" id="timelineContainer"></div>
+    </section>
+
+    <!-- 4. COSAS QUE AMAMOS JUNTOS -->
+    <section id="planes" class="reveal">
+      <span class="section-eyebrow">Nuestros favoritos</span>
+      <h2 class="section-title">Cosas que amamos juntos</h2>
+      <div class="divider">❣️</div>
+
+      <div class="love-grid">
+        <div class="love-card"><span class="love-emoji">🎬</span><span class="love-label">Ver películas juntos</span></div>
+        <div class="love-card"><span class="love-emoji">🧁</span><span class="love-label">Hacer postres (Bucle)</span></div>
+        <div class="love-card"><span class="love-emoji">🌭</span><span class="love-label">Perritos en Doggis</span></div>
+        <div class="love-card"><span class="love-emoji">🍦</span><span class="love-label">Helado de McDonald's</span></div>
+        <div class="love-card"><span class="love-emoji">🍔</span><span class="love-label">Salir por hamburguesas</span></div>
+        <div class="love-card"><span class="love-emoji">❣️</span><span class="love-label">Cualquier momento juntos</span></div>
+      </div>
+    </section>
+
+    <!-- 5. TOCADISCOS VINTAGE DE YOKO -->
+    <section id="vinilo" class="reveal">
+      <div class="vinyl-card" id="vinylCard">
+        <span class="section-eyebrow" style="color:var(--gold-soft);">Nuestra canción del 2026</span>
+        <div class="turntable">
+          <div class="vinyl-disc" id="vinylDisc" role="button" aria-label="Reproducir o pausar Yoko">
+            <div class="vinyl-center">
+              Yoko ❣️
+              <div class="vinyl-spindle"></div>
+            </div>
+          </div>
+          <svg class="tonearm" viewBox="0 0 70 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="54" cy="14" r="10" fill="#C9A45C" stroke="#FFFDF9" stroke-width="2" />
+            <circle cx="54" cy="14" r="3.5" fill="#221612" />
+            <path d="M54 14 L46 70 L22 94" stroke="#E8D5A8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+            <rect x="12" y="90" width="16" height="9" rx="2" transform="rotate(-38 20 94)" fill="#8B2635" stroke="#FFFDF9" stroke-width="1" />
+          </svg>
+        </div>
+
+        <h2 class="track-title">Yoko — Álvaro Díaz</h2>
+
+        <div class="progress-wrap">
+          <div class="progress-bar" id="progressBar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="time-row">
+            <span id="curTime">0:00</span>
+            <span id="totTime">0:00</span>
+          </div>
+        </div>
+
+        <button type="button" class="btn-burgundy" id="vinylPlayBtn" style="max-width:210px; margin:0 auto;">▶ Reproducir</button>
+        <p class="vinyl-note">Sube el volumen, mi princesita hermosa ❣️</p>
+        <div class="audio-status" id="audioStatus">No se pudo cargar Media/Yoko.mp3. Verifica la conexión o el archivo en la carpeta Media/.</div>
+
+        <audio id="yokoAudio" src="Media/Yoko.mp3" preload="metadata"></audio>
+      </div>
+    </section>
+
+    <!-- 6. 5 TARJETAS GIRATORIAS -->
+    <section id="gracias" class="reveal">
+      <span class="section-eyebrow">Toca cada tarjeta</span>
+      <h2 class="section-title">5 cosas que amé de ti en el 2026</h2>
+      <div class="divider">❣️</div>
+
+      <div class="flip-grid">
+        <div class="flip-card" role="button" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="flip-num">#1 ❣️</span>
+              <span class="flip-title">Siempre a mi lado</span>
+              <span class="flip-hint">Toca para descubrir</span>
+            </div>
+            <div class="flip-face flip-back">A pesar de todo lo que pasamos este año, nunca me soltaste la mano.</div>
+          </div>
+        </div>
+
+        <div class="flip-card" role="button" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="flip-num">#2 ❣️</span>
+              <span class="flip-title">Mi apoyo seguro</span>
+              <span class="flip-hint">Toca para descubrir</span>
+            </div>
+            <div class="flip-face flip-back">Sé que puedo contar contigo siempre, en las buenas y en las difíciles.</div>
+          </div>
+        </div>
+
+        <div class="flip-card" role="button" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="flip-num">#3 ❣️</span>
+              <span class="flip-title">Mi prioridad</span>
+              <span class="flip-hint">Toca para descubrir</span>
+            </div>
+            <div class="flip-face flip-back">Aunque a veces no lo creas o no lo veas así, siempre vas a ser una prioridad para mí.</div>
+          </div>
+        </div>
+
+        <div class="flip-card" role="button" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="flip-num">#4 ❣️</span>
+              <span class="flip-title">El amor de mi vida</span>
+              <span class="flip-hint">Toca para descubrir</span>
+            </div>
+            <div class="flip-face flip-back">Eres el amor de mi vida entera y mi mejor coincidencia del 2026.</div>
+          </div>
+        </div>
+
+        <div class="flip-card full" role="button" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="flip-num">#5 ❣️</span>
+              <span class="flip-title">Todo contigo</span>
+              <span class="flip-hint">Toca para descubrir</span>
+            </div>
+            <div class="flip-face flip-back">Si tuviera que repetir un instante del año, sería cualquiera... con tal de que sea junto a ti ❣️.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TRIVIA DIVERTIDA -->
+    <section id="trivia" class="reveal">
+      <span class="section-eyebrow">Hora de jugar</span>
+      <h2 class="section-title">¿Cuánto te acuerdas de nuestro 2026?</h2>
+      <div class="divider">❣️</div>
+      <div class="quiz-box" id="quizBox"></div>
+    </section>
+
+    <!-- 8. POSTAL DE METAS 2027 -->
+    <section id="deseos" class="reveal">
+      <span class="section-eyebrow">Para el próximo año</span>
+      <h2 class="section-title">Postal de metas y deseos 2027</h2>
+      <div class="divider">❣️</div>
+
+      <div class="postcard">
+        <div class="postcard-inner">
+          <div class="wish-progress" id="wishProgress">0 / 5 planes sellados</div>
+          <ul class="wish-list" id="wishList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. SOBRE LACRADO -->
+    <section id="carta" class="reveal">
+      <span class="section-eyebrow">Para despedir el año</span>
+      <h2 class="section-title">Una carta solo para ti</h2>
+      <div class="divider">❣️</div>
+
+      <div class="envelope" id="envelopeBox">
+        <div class="envelope-to">Para: Mi princesita hermosa ❣️</div>
+        <button type="button" class="wax-seal" aria-label="Abrir carta">❣️</button>
+        <div class="envelope-hint" id="envelopeHint">Toca el sello de lacre para abrir</div>
+      </div>
+
+      <article class="letter-paper" id="letterPaper">No quería despedir el 2026 sin regalarte un pedacito de todo lo q vivimos mi amor. Pareciera mentira que en enero recién estábamos empezando a salir estábamos riéndonos y conociendonos, y hoy estemos cerrando el año con tantos recuerdos q tenemos juntos.
+
+Desde el 22 de mayo en wakame cuando me dijiste q si hasta el circo q nos encontramos a tu tia en la entrada y nos tomo una foto, el gym q fuimos en barrio obrero q no duramos ni una semana aún hace poco si fuimos más o menos bien ajsjsjjsjs Pero los perritos y los helados de Mac donaldss lo compensaron. 
+De vdd me encanta todo lo que hemos construido este año, está relacion tan bonita q tenemos q aunque aveces son peleas se que son cosas q aveces pasan y podemos seguir adelante, nuestro emprendimiento bucle que no hemos podido hacer y vender x falta de tiempo, los regalos, el tiempo de calidad las salidas aunque hubo un tiempo q fue un poco monótono poco a poco hemos vuelto a salir y disfrutar de todo un poco, desde, cuando yo me caí en la moto y me cuidaste y yo estaba muy mal y estuviste en mi casa, cuando tú te pusiste mala y yo estuve en tu casa cuidándote, cuando nació y murió mi sobrinita, cuando operaron a mi mamá, cuando operaron a tu mamá,  bueno hemos vivido muchas cosas este año.
+
+Gracias x el concierto de beele por el detalle tan lindo q tuviste cuando decoraste mi cuarto con globos, x la franela, x los chocolates, el 14 de febrero me diste un reloj, un suéter una gorra, mis mentas fv, en mi cumpleaños un cuadro de mi cantante fv, y el 24 de diciembre una cartera y un perfume me has regalado muchas cosas más y estoy muy agradecido x eso.
+
+Se que me faltan muchas otras cosas q contar y recuerdos que mostrar Pero esto es solo un pequeñito recordatorio de todo lo que hemos vivido este año tan maravilloso juntos...
+
+Y quiero q te quede algo muy claro antes de que empiece el 2027: agradezco infinitamente que a pesar de todo siempre has estado a mi lado, y se q puedo contar contigo siempre. 
+Siempre vas a ser una prioridad para mi, mi princesita hermosa y aunque aveces no lo creas o no lo veas así. Y sobre todo q eres el amor de mi vida entera te amo con todo mi corazoncito❣️❣️ 
+
+Gracias x hacer que todo esté 2026 valiera completamente la pena ¡ Vamos x un 2027 todavía más bonito juntos!
+
+Con todo mi amor para ti mi princesita hermosa ❣️</article>
+    </section>
+
+    <!-- 10. BRINDIS FINAL -->
+    <section class="finale reveal">
+      <div class="divider">❣️</div>
+      <h2 class="section-title" style="font-size:2rem;">¡Adiós 2026, hola 2027!</h2>
+      <p class="section-helper">Por todos los momentos que nos faltan vivir juntos ❣️</p>
+      <button type="button" class="btn-finale" id="toastBtn">🎆 ¡Brindar por nuestro 2027! ❣️</button>
+      <p class="footer-note">Hecho con todo mi amor para ti • 31 de diciembre de 2026 ❣️</p>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX FULLSCREEN -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de recuerdos">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Cerrar">×</button>
+    <button type="button" class="lb-nav prev" id="lbPrev" aria-label="Anterior">‹</button>
+    <div class="lightbox-content" id="lbContent"></div>
+    <button type="button" class="lb-nav next" id="lbNext" aria-label="Siguiente">›</button>
+  </div>
+
+  <!-- CANVAS FUEGOS ARTIFICIALES -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <div class="toast-modal" id="toastModal">
+    <h3>¡Feliz Año Nuevo 2027! ❣️</h3>
+    <p>Por muchísimos más recuerdos, postres, citas y abrazos juntos, mi princesita hermosa ❣️</p>
+    <div style="display:flex; gap:8px; justify-content:center;">
+      <button type="button" class="btn-mini-gold" id="relaunchBtn">Más fuegos ❣️</button>
+      <button type="button" class="btn-mini-gold" id="closeToastBtn">Cerrar</button>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       RUTAS EXACTAS VERIFICADAS EN GITHUB (Media/)
+    ===================================================================== */
+    const MEDIA_CONFIG = {
+      portada: 'Media/portada.jpg',
+      audio: 'Media/Yoko.mp3',
+      meses: {
+        enero: ['Media/enero-1.jpg', 'Media/enero-2.jpg'],
+        febrero: ['Media/febrero-1.jpg', 'Media/febrero-2.mp4', 'Media/febrero-3.mp4', 'Media/febrero-4.jpg', 'Media/febrero-5.jpg'],
+        marzo: ['Media/marzo-1.mp4', 'Media/marzo-2.mp4', 'Media/marzo-3.jpg'],
+        abril: ['Media/abril-1.jpg', 'Media/abril-2.jpg'],
+        mayo: ['Media/mayo-1.jpg', 'Media/mayo-2.jpg'],
+        junio: ['Media/junio-1.jpg', 'Media/junio-2.jpg'],
+        julio: ['Media/julio-1.mp4', 'Media/julio-2.jpg'],
+        agosto: ['Media/agosto-1.jpg', 'Media/agosto-2.jpg', 'Media/agosto-3.jpg'],
+        septiembre: ['Media/septiembre-1.jpg', 'Media/septiembre-2.mp4', 'Media/septiembre-3.jpg'],
+        octubre: ['Media/octubre-1.jpg', 'Media/octubre-2.jpg', 'Media/Octubre-3.mp4'],
+        noviembre: ['Media/noviembre-1.jpg', 'Media/noviembre-2.mp4', 'Media/noviembre-3.mp4'],
+        diciembre: ['Media/diciembre-1.jpg', 'Media/diciembre-2.jpg', 'Media/diciembre-3.jpg', 'Media/Diciembre-4.jpg']
+      }
+    };
+
+    const VIDEO_RE = /\.(mp4|webm|mov|m4v)$/i;
+    const isVideo = (src) => VIDEO_RE.test(src);
+
+    /* =====================================================================
+       1. PORTADA -> LIGHTBOX
+    ===================================================================== */
+    const heroCoverImg = document.getElementById('heroCoverImg');
+    heroCoverImg.src = MEDIA_CONFIG.portada;
+    document.getElementById('heroImgWrap').addEventListener('click', () => {
+      openLightbox([MEDIA_CONFIG.portada], 0);
+    });
+
+    /* =====================================================================
+       2. CONTADOR EN VIVO ("Novios oficiales" desde 22/05/2026 -04:00)
+    ===================================================================== */
+    (function startCounter() {
+      const startTs = new Date('2026-05-22T00:00:00-04:00').getTime();
+      const pad = (n) => String(Math.floor(n)).padStart(2, '0');
+      const dEl = document.getElementById('cDays');
+      const hEl = document.getElementById('cHours');
+      const mEl = document.getElementById('cMins');
+      const sEl = document.getElementById('cSecs');
+
+      function update() {
+        const diff = Math.max(0, Date.now() - startTs);
+        dEl.textContent = Math.floor(diff / 86400000);
+        hEl.textContent = pad((diff % 86400000) / 3600000);
+        mEl.textContent = pad((diff % 3600000) / 60000);
+        sEl.textContent = pad((diff % 60000) / 1000);
+      }
+      update();
+      setInterval(update, 1000);
+    })();
+
+    /* =====================================================================
+       3. LÍNEA DE TIEMPO MES A MES + CARRUSEL
+    ===================================================================== */
+    const MONTHS_DATA = [
+      { key: 'enero', badge: 'ENERO 2026', title: 'Donde todo empezó', desc: 'Empezamos a salir, riéndonos y conociéndonos muchísimo.' },
+      { key: 'febrero', badge: 'FEBRERO 2026', title: 'San Valentín', desc: 'Nuestro primer intercambio de regalos lleno de cariño y detalles.' },
+      { key: 'marzo', badge: 'MARZO 2026', title: 'Luchitas en el cuarto', desc: 'Risas infinitas y nuestras clásicas luchitas donde siempre había revancha.' },
+      { key: 'abril', badge: 'ABRIL 2026', title: 'La uni y el circo', desc: 'Tú en primer semestre, yo en cuarto, y nuestra salida inolvidable al circo.' },
+      { key: 'mayo', badge: 'MAYO 2026', title: 'El "sí" en Wakame', desc: 'El 22 de mayo, comiendo tu sushi favorito en Wakame, te pedí que fueras mi novia.', special: true },
+      { key: 'junio', badge: 'JUNIO 2026', title: 'El intento de gym', desc: 'No duramos ni una semana en el gym, pero los perritos, helados y chucherías lo compensaron.' },
+      { key: 'julio', badge: 'JULIO 2026', title: 'Entre estudios y tú', desc: 'Casi no documentamos este mes, pero nos quedó un recuerdo bien bonito juntos.' },
+      { key: 'agosto', badge: 'AGOSTO 2026', title: 'Tu expo y tu cumple', desc: 'Te ayudé en tu expo de cultura y comida de la uni, y el 23 celebramos tu cumpleaños.' },
+      { key: 'septiembre', badge: 'SEPTIEMBRE 2026', title: 'Bucle y mis Hot Wheels', desc: 'Creamos nuestro emprendimiento Bucle de postres y el 30 me regalaste unos Hot Wheels muy lindos.' },
+      { key: 'octubre', badge: 'OCTUBRE 2026', title: 'Trabajo, cuidados y disfraces', desc: 'Empezaste en el negocio de laptops, te cuidé el 11 cuando te enfermaste y el 31 fuimos a una fiesta de disfraces.' },
+      { key: 'noviembre', badge: 'NOVIEMBRE 2026', title: 'Beéle y mi cumpleaños', desc: 'El 8 cantamos en el concierto de Beéle y el 9 decoraste mi cuarto bien bonito con muchos regalos.' },
+      { key: 'diciembre', badge: 'DICIEMBRE 2026', title: 'Glamping, Navidad y tatuaje', desc: 'Glamping en familia, pijamas navideñas, el 24 juntos y el 26 nos tatuamos nuestro corazón ❣️.', special: true }
+    ];
+
+    function pauseVideosIn(el) {
+      el.querySelectorAll('video').forEach(v => {
+        try { v.pause(); } catch (_) {}
+      });
+    }
+
+    function renderTimeline() {
+      const container = document.getElementById('timelineContainer');
+      container.innerHTML = '';
+
+      MONTHS_DATA.forEach(m => {
+        const items = MEDIA_CONFIG.meses[m.key] || [];
+        let index = 0;
+
+        const wrap = document.createElement('article');
+        wrap.className = 'month-card-wrap reveal' + (m.special ? ' special' : '');
+        wrap.innerHTML = `
+          <span class="timeline-pin"></span>
+          <div class="polaroid">
+            <div class="washi-tape"></div>
+            <div class="carousel-viewport">
+              <span class="slide-counter">1 / ${items.length}</span>
+              <div class="carousel-track"></div>
+              <button type="button" class="carousel-btn prev" aria-label="Anterior">‹</button>
+              <button type="button" class="carousel-btn next" aria-label="Siguiente">›</button>
+            </div>
+            <div class="carousel-dots"></div>
+            <div class="polaroid-meta">
+              <span class="month-badge">${m.badge}</span>
+              <h3 class="month-title">${m.title}</h3>
+              <p class="month-desc">${m.desc}</p>
+            </div>
+          </div>
+        `;
+        container.appendChild(wrap);
+
+        const viewport = wrap.querySelector('.carousel-viewport');
+        const track = wrap.querySelector('.carousel-track');
+        const counter = wrap.querySelector('.slide-counter');
+        const prevBtn = wrap.querySelector('.carousel-btn.prev');
+        const nextBtn = wrap.querySelector('.carousel-btn.next');
+        const dotsWrap = wrap.querySelector('.carousel-dots');
+
+        items.forEach((src, i) => {
+          const slide = document.createElement('div');
+          slide.className = 'carousel-slide' + (isVideo(src) ? ' is-video' : '');
+          if (isVideo(src)) {
+            const vid = document.createElement('video');
+            vid.src = src;
+            vid.controls = true;
+            vid.playsInline = true;
+            vid.preload = 'metadata';
+            slide.appendChild(vid);
+          } else {
+            const img = document.createElement('img');
+            img.src = src;
+            img.alt = `${m.badge} - recuerdo ${i + 1}`;
+            img.loading = i === 0 ? 'eager' : 'lazy';
+            img.decoding = 'async';
+            img.addEventListener('click', () => openLightbox(items, i));
+            slide.appendChild(img);
+          }
+          track.appendChild(slide);
+        });
+
+        function updateUI() {
+          track.style.transform = `translateX(-${index * 100}%)`;
+          counter.textContent = `${index + 1} / ${items.length}`;
+          prevBtn.classList.toggle('disabled', index === 0);
+          nextBtn.classList.toggle('disabled', index === items.length - 1);
+          wrap.classList.toggle('viewing-extra', index > 0);
+
+          dotsWrap.innerHTML = '';
+          items.forEach((_, i) => {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.className = 'dot-btn' + (i === index ? ' active' : '');
+            dot.setAttribute('aria-label', `Ir al recuerdo ${i + 1}`);
+            dot.addEventListener('click', () => {
+              if (i !== index) {
+                pauseVideosIn(wrap);
+                index = i;
+                updateUI();
+              }
+            });
+            dotsWrap.appendChild(dot);
+          });
+        }
+
+        prevBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (index > 0) {
+            pauseVideosIn(wrap);
+            index--;
+            updateUI();
+          }
+        });
+        nextBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (index < items.length - 1) {
+            pauseVideosIn(wrap);
+            index++;
+            updateUI();
+          }
+        });
+
+        let startX = 0;
+        viewport.addEventListener('touchstart', (e) => {
+          startX = e.touches[0].clientX;
+        }, { passive: true });
+        viewport.addEventListener('touchend', (e) => {
+          const dx = e.changedTouches[0].clientX - startX;
+          if (dx < -40 && index < items.length - 1) {
+            pauseVideosIn(wrap);
+            index++;
+            updateUI();
+          } else if (dx > 40 && index > 0) {
+            pauseVideosIn(wrap);
+            index--;
+            updateUI();
+          }
+        }, { passive: true });
+
+        updateUI();
+      });
+    }
+    renderTimeline();
+
+    /* =====================================================================
+       4. LIGHTBOX FULLSCREEN
+    ===================================================================== */
+    const lightbox = document.getElementById('lightbox');
+    const lbContent = document.getElementById('lbContent');
+    const lbClose = document.getElementById('lbClose');
+    const lbPrev = document.getElementById('lbPrev');
+    const lbNext = document.getElementById('lbNext');
+    let lbItems = [];
+    let lbIdx = 0;
+
+    function renderLightbox() {
+      lbContent.innerHTML = '';
+      const src = lbItems[lbIdx];
+      if (!src) return;
+      if (isVideo(src)) {
+        const vid = document.createElement('video');
+        vid.src = src;
+        vid.controls = true;
+        vid.playsInline = true;
+        lbContent.appendChild(vid);
+      } else {
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = 'Recuerdo ampliado';
+        lbContent.appendChild(img);
+      }
+      const multi = lbItems.length > 1;
+      lbPrev.classList.toggle('hidden', !multi);
+      lbNext.classList.toggle('hidden', !multi);
+    }
+
+    function openLightbox(items, startIndex) {
+      lbItems = items;
+      lbIdx = startIndex || 0;
+      renderLightbox();
+      lightbox.classList.add('open');
+    }
+
+    function closeLightbox() {
+      pauseVideosIn(lbContent);
+      lightbox.classList.remove('open');
+      lbContent.innerHTML = '';
+    }
+
+    lbClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    lbPrev.addEventListener('click', () => {
+      pauseVideosIn(lbContent);
+      lbIdx = (lbIdx - 1 + lbItems.length) % lbItems.length;
+      renderLightbox();
+    });
+    lbNext.addEventListener('click', () => {
+      pauseVideosIn(lbContent);
+      lbIdx = (lbIdx + 1) % lbItems.length;
+      renderLightbox();
+    });
+
+    /* =====================================================================
+       5. TOCADISCOS VINTAGE — YOKO
+    ===================================================================== */
+    const yokoAudio = document.getElementById('yokoAudio');
+    yokoAudio.src = MEDIA_CONFIG.audio;
+    const vinylCard = document.getElementById('vinylCard');
+    const vinylDisc = document.getElementById('vinylDisc');
+    const vinylPlayBtn = document.getElementById('vinylPlayBtn');
+    const heroMusicBtn = document.getElementById('heroMusicBtn');
+    const progressBar = document.getElementById('progressBar');
+    const progressFill = document.getElementById('progressFill');
+    const curTime = document.getElementById('curTime');
+    const totTime = document.getElementById('totTime');
+    const audioStatus = document.getElementById('audioStatus');
+
+    function fmt(sec) {
+      if (!Number.isFinite(sec)) return '0:00';
+      return `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, '0')}`;
+    }
+
+    function setPlayingUI(playing) {
+      vinylCard.classList.toggle('playing', playing);
+      vinylDisc.classList.toggle('spinning', playing);
+      vinylPlayBtn.textContent = playing ? '❚❚ Pausar' : '▶ Reproducir';
+      heroMusicBtn.textContent = playing ? '❚❚ Pausar Yoko' : '▶ Escuchar Yoko ❣️';
+    }
+
+    function toggleAudio() {
+      if (yokoAudio.paused) {
+        yokoAudio.play().then(() => {
+          audioStatus.classList.remove('show');
+          setPlayingUI(true);
+        }).catch(() => {
+          audioStatus.classList.add('show');
+          setPlayingUI(false);
+        });
+      } else {
+        yokoAudio.pause();
+        setPlayingUI(false);
+      }
+    }
+
+    vinylPlayBtn.addEventListener('click', toggleAudio);
+    vinylDisc.addEventListener('click', toggleAudio);
+    heroMusicBtn.addEventListener('click', () => {
+      document.getElementById('vinilo').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (yokoAudio.paused) {
+        yokoAudio.play().then(() => {
+          audioStatus.classList.remove('show');
+          setPlayingUI(true);
+        }).catch(() => {
+          audioStatus.classList.add('show');
+          setPlayingUI(false);
+        });
+      }
+    });
+
+    yokoAudio.addEventListener('loadedmetadata', () => {
+      totTime.textContent = fmt(yokoAudio.duration);
+    });
+    yokoAudio.addEventListener('timeupdate', () => {
+      if (yokoAudio.duration) {
+        progressFill.style.width = `${(yokoAudio.currentTime / yokoAudio.duration) * 100}%`;
+        curTime.textContent = fmt(yokoAudio.currentTime);
+        totTime.textContent = fmt(yokoAudio.duration);
+      }
+    });
+    yokoAudio.addEventListener('ended', () => setPlayingUI(false));
+    yokoAudio.addEventListener('error', () => {
+      audioStatus.classList.add('show');
+      setPlayingUI(false);
+    });
+
+    progressBar.addEventListener('click', (e) => {
+      if (!yokoAudio.duration) return;
+      const rect = progressBar.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      yokoAudio.currentTime = ratio * yokoAudio.duration;
+    });
+
+    /* =====================================================================
+       6. TARJETAS GIRATORIAS 3D
+    ===================================================================== */
+    document.querySelectorAll('.flip-card').forEach(card => {
+      card.addEventListener('click', () => card.classList.toggle('flipped'));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          card.classList.toggle('flipped');
+        }
+      });
+    });
+
+    /* =====================================================================
+       7. TRIVIA (5 PREGUNTAS)
+    ===================================================================== */
+    const QUIZ = [
+      { q: '¿Dónde me dijiste que sí el 22 de mayo?', opts: ['Wakame', 'Un cine', 'Un parque'], correct: 0, msg: '¡Exacto! En Wakame comiendo tu sushi favorito ❣️' },
+      { q: '¿Cuánto duramos intentando ir al gym en junio?', opts: ['Un mes', 'Ni una semana', 'Seis meses'], correct: 1, msg: '¡Ni una semana! Pero los perritos lo compensaron ❣️' },
+      { q: '¿Cómo se llama nuestro emprendimiento de postres?', opts: ['Dulce Amor', 'Bucle', 'Moka'], correct: 1, msg: '¡Bucle! Pronto volvemos con todo ❣️' },
+      { q: '¿Qué concierto vivimos juntos el 8 de noviembre?', opts: ['Beéle', 'Álvaro Díaz', 'Feid'], correct: 0, msg: '¡Beéle! Qué noche tan linda ❣️' },
+      { q: '¿Qué nos tatuamos el 26 de diciembre?', opts: ['Una estrella', 'Un corazón ❣️', 'Una fecha'], correct: 1, msg: '¡Un corazón ❣️ para siempre en la piel!' }
+    ];
+
+    let qIdx = 0;
+    let qScore = 0;
+    let qLock = false;
+    const quizBox = document.getElementById('quizBox');
+
+    function renderQuiz() {
+      if (qIdx >= QUIZ.length) {
+        if (qScore >= 3) miniHearts();
+        quizBox.innerHTML = `
+          <div style="text-align:center; padding:8px 0;">
+            <span class="section-eyebrow">Resultado final</span>
+            <div class="font-serif" style="font-size:2.4rem; font-weight:700; color:var(--burgundy); margin:4px 0;">${qScore} / ${QUIZ.length}</div>
+            <p class="section-helper" style="margin-bottom:16px;">¡Igual ganaste mi corazón completo ❣️!</p>
+            <button type="button" class="btn-burgundy" id="quizRetry" style="max-width:200px; margin:0 auto;">Volver a jugar ↻</button>
+          </div>
+        `;
+        document.getElementById('quizRetry').addEventListener('click', () => {
+          qIdx = 0; qScore = 0; renderQuiz();
+        });
+        return;
+      }
+
+      const item = QUIZ[qIdx];
+      const dots = QUIZ.map((_, i) => `<span class="q-dot ${i < qIdx ? 'done' : (i === qIdx ? 'active' : '')}"></span>`).join('');
+      const opts = item.opts.map((o, i) => `<button type="button" class="quiz-opt" data-i="${i}">${o}</button>`).join('');
+      quizBox.innerHTML = `
+        <div class="quiz-dots">${dots}</div>
+        <h3 class="quiz-question">${item.q}</h3>
+        <div class="quiz-options">${opts}</div>
+        <div class="quiz-feedback" id="qFeedback"></div>
+      `;
+      qLock = false;
+      quizBox.querySelectorAll('.quiz-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (qLock) return;
+          qLock = true;
+          const choice = Number(btn.dataset.i);
+          const fb = document.getElementById('qFeedback');
+          const all = quizBox.querySelectorAll('.quiz-opt');
+          if (choice === item.correct) {
+            qScore++;
+            btn.classList.add('correct');
+            fb.textContent = item.msg;
+            miniHearts();
+          } else {
+            btn.classList.add('wrong');
+            all[item.correct].classList.add('correct');
+            fb.textContent = '¡Casi! ' + item.msg;
+          }
+          setTimeout(() => { qIdx++; renderQuiz(); }, 1350);
+        });
+      });
+    }
+    renderQuiz();
+
+    /* =====================================================================
+       8. POSTAL DE METAS 2027
+    ===================================================================== */
+    const WISHES = [
+      'Retomar Bucle y vender muchos postres juntos',
+      'Volver al gym (y durar más de una semana ajsjsjs)',
+      "Más citas de perritos en Doggis, hamburguesas y helado de McDonald's",
+      'Seguir viajando y creando recuerdos inolvidables',
+      'Celebrar muchos aniversarios más siempre de la mano ❣️'
+    ];
+    const wishState = WISHES.map(() => false);
+    const wishListEl = document.getElementById('wishList');
+    const wishProgressEl = document.getElementById('wishProgress');
+
+    function renderWishes() {
+      const done = wishState.filter(Boolean).length;
+      wishProgressEl.textContent = `${done} / ${WISHES.length} planes sellados`;
+      wishListEl.innerHTML = '';
+      WISHES.forEach((txt, i) => {
+        const li = document.createElement('li');
+        li.className = 'wish-item' + (wishState[i] ? ' checked' : '');
+        li.innerHTML = `<span class="wish-check">✓</span><span class="wish-text">${txt}</span>`;
+        li.addEventListener('click', () => {
+          wishState[i] = !wishState[i];
+          renderWishes();
+        });
+        wishListEl.appendChild(li);
+      });
+    }
+    renderWishes();
+
+    /* =====================================================================
+       9. SOBRE LACRADO
+    ===================================================================== */
+    const envelopeBox = document.getElementById('envelopeBox');
+    const letterPaper = document.getElementById('letterPaper');
+    const envelopeHint = document.getElementById('envelopeHint');
+    envelopeBox.addEventListener('click', () => {
+      const isOpen = letterPaper.classList.toggle('open');
+      envelopeHint.textContent = isOpen ? 'Carta abierta ❣️ (toca para cerrar)' : 'Toca el sello de lacre para abrir';
+      if (isOpen) {
+        setTimeout(() => letterPaper.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+      }
+    });
+
+    /* =====================================================================
+       10. FUEGOS ARTIFICIALES, CONFETI & ❣️
+    ===================================================================== */
+    const canvas = document.getElementById('fireworksCanvas');
+    const ctx = canvas.getContext('2d');
+    const toastModal = document.getElementById('toastModal');
+    let sparks = [];
+    let hearts = [];
+    let animId = null;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    const COLORS = ['#C9A45C', '#F2D9A0', '#8B2635', '#FAF3E8'];
+
+    function spawnBurst(x, y) {
+      for (let i = 0; i < 42; i++) {
+        const angle = (Math.PI * 2 * i) / 42 + Math.random() * 0.2;
+        const speed = 2 + Math.random() * 4.8;
+        sparks.push({
+          x, y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          alpha: 1,
+          r: 2 + Math.random() * 2.8,
+          c: COLORS[Math.floor(Math.random() * COLORS.length)]
+        });
+      }
+      for (let j = 0; j < 7; j++) {
+        hearts.push({
+          x: x + (Math.random() - 0.5) * 70,
+          y: y + (Math.random() - 0.5) * 40,
+          vx: (Math.random() - 0.5) * 1.3,
+          vy: -1.4 - Math.random() * 2.1,
+          alpha: 1,
+          size: 18 + Math.random() * 10
+        });
+      }
+    }
+
+    function miniHearts() {
+      resizeCanvas();
+      canvas.classList.add('active');
+      const cx = canvas.width * 0.5;
+      const cy = canvas.height * 0.45;
+      for (let j = 0; j < 12; j++) {
+        hearts.push({
+          x: cx + (Math.random() - 0.5) * 160,
+          y: cy + (Math.random() - 0.5) * 60,
+          vx: (Math.random() - 0.5) * 1.5,
+          vy: -1.5 - Math.random() * 2.2,
+          alpha: 1,
+          size: 20 + Math.random() * 8
+        });
+      }
+      if (!animId) loopFX();
+    }
+
+    function loopFX() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      sparks = sparks.filter(p => p.alpha > 0.03);
+      sparks.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.06;
+        p.alpha -= 0.015;
+        ctx.globalAlpha = Math.max(0, p.alpha);
+        ctx.fillStyle = p.c;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      hearts = hearts.filter(h => h.alpha > 0.03);
+      hearts.forEach(h => {
+        h.x += h.vx;
+        h.y += h.vy;
+        h.alpha -= 0.012;
+        ctx.globalAlpha = Math.max(0, h.alpha);
+        ctx.font = `${h.size}px serif`;
+        ctx.fillText('❣️', h.x, h.y);
+      });
+
+      ctx.globalAlpha = 1;
+      if (sparks.length > 0 || hearts.length > 0) {
+        animId = requestAnimationFrame(loopFX);
+      } else {
+        animId = null;
+        canvas.classList.remove('active');
+      }
+    }
+
+    function launchCelebration() {
+      resizeCanvas();
+      canvas.classList.add('active');
+      for (let i = 0; i < 4; i++) {
+        setTimeout(() => {
+          spawnBurst(
+            canvas.width * (0.18 + Math.random() * 0.64),
+            canvas.height * (0.18 + Math.random() * 0.36)
+          );
+          if (!animId) loopFX();
+        }, i * 320);
+      }
+      toastModal.classList.add('show');
+    }
+
+    document.getElementById('toastBtn').addEventListener('click', launchCelebration);
+    document.getElementById('relaunchBtn').addEventListener('click', launchCelebration);
+    document.getElementById('closeToastBtn').addEventListener('click', () => toastModal.classList.remove('show'));
+
+    /* =====================================================================
+       11. SCROLL REVEAL
+    ===================================================================== */
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
